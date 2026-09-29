@@ -19,4 +19,3 @@ A console-based Java application for booking transportation across 10 major Germ
 3. Add transport data files (.txt or .csv)
 4. Run `BookingSystem.java`
 
-## Project Structure
